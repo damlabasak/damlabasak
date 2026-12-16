@@ -34,15 +34,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=damlabasak&show_icons=true&theme=radical" height="150"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=damlabasak&layout=compact&theme=radical" height="150"/>
-</p>
-
----
-
 ### ⚡ Fun Fact
 
 > If the UI isn’t clean, it bothers me 😄
